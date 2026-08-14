@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:14.3
+    container_name: pasaje_go_db
+    restart: always
+    environment:
+      POSTGRES_USER: riaydev
+      POSTGRES_PASSWORD: psjgo123
+      POSTGRES_DB: pasaje_go_db
+    ports:
+      - "5432:5432"
+    # volumes:
+    #   - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+
+
